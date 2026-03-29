@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Recommendation</title>
+</head>
+<body>
+    <h2>AI Job Recommendation System</h2>
+
+    <form action="/predict-ui" method="post">
+        <input type="text" name="skills" placeholder="Enter your skills">
+        <button type="submit">Predict</button>
+    </form>
+
+    <h3>{{ result }}</h3>
+</body>
+</html>
